@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AeroSense 🌍
 
 AeroSense is a comprehensive environmental monitoring application that provides real-time air quality data, weather information, and personalized health recommendations. Built with JavaFX, the application integrates multiple APIs to deliver accurate environmental insights and health guidance based on current conditions.
@@ -229,7 +229,6 @@ For support, email [your-email@example.com] or create an issue in the GitHub rep
 - [ ] Machine learning for predictive air quality analysis
 - [ ] Multi-language support
 
----
 
 **AeroSense** - *Breathe Smart, Live Healthy* 🌱
 =======
